@@ -1,4 +1,5 @@
 # Test-Driven Development Projekt (A1–A3)
+Repository: **Repository:https://github.com/kabe7895/ESA_TST_E1**
 
 ## Überblick
 
@@ -37,7 +38,7 @@ Verbesserung der Codequalität ohne Änderung des Verhaltens.
 
 ---
 
-# 🛒 A2 – Shopping Cart (TDD mit Git History)
+# A2 – Shopping Cart (TDD mit Git History)
 
 ## Ziel
 
@@ -65,13 +66,48 @@ Jedes Feature wurde in drei Schritten entwickelt:
 
 ---
 
-## 🔬 A3 Mocking Nachweis
+# A3 Mocking 
 
-Der Test ersetzt `datetime.now()` durch einen festen Wert mittels `unittest.mock.patch`, um deterministische Testergebnisse zu gewährleisten.
+Der Test ersetzt `datetime.now()` durch einen festen Wert mittels `unittest.mock.patch`, um deterministische Testergebnisse zu gewährleisten. 
+
+## Begründung der Mocking-Wahl
+
+Die Methode `datetime.now()` wurde gemockt, weil sie von der aktuellen Systemzeit abhängt und somit bei jedem Testlauf unterschiedliche Ergebnisse liefern kann. Durch das Mocking wird ein fester Zeitwert verwendet, wodurch der Test reproduzierbar und unabhängig von äußeren Einflüssen wird.
 
 ---
+# Einsatz von KI
 
-## Git History
+Für die Umsetzung dieses Projekts wurde ChatGPT als unterstützendes Werkzeug eingesetzt. Die KI diente als Hilfe bei der Planung des Test-Driven-Development-Prozesses, der Erstellung von Unit-Tests, der Implementierung des Shopping Carts sowie beim Mocking einer externen Abhängigkeit. Alle Vorschläge wurden überprüft, angepasst und eigenständig in das Projekt integriert.
+
+## Verwendeter Prompt
+
+> „Hilf mir Schritt für Schritt ein TDD-Projekt in Python aufzubauen mit Unit Tests, Shopping Cart und Git-Commits im RED → GREEN → REFACTOR-Stil. Zusätzlich benötige ich ein Beispiel für Mocking einer externen Abhängigkeit.“
+
+## Zusammenfassung der KI-Unterstützung
+
+Die KI unterstützte bei:
+
+- der Projektstruktur (Calculator, Shopping Cart und Mocking),
+- der Erstellung von Unit-Tests einschließlich Exception-Tests,
+- der Umsetzung des Shopping Carts nach dem TDD-Prinzip,
+- der Implementierung eines Mocking-Beispiels mit `datetime.now()`,
+- der Planung einer nachvollziehbaren Git-History im RED → GREEN → REFACTOR-Zyklus.
+
+## Eigene Bewertung und Anpassungen
+
+Die vorgeschlagenen Lösungen bildeten eine gute Grundlage, mussten jedoch an mehreren Stellen angepasst werden. Während der Umsetzung traten unter anderem folgende Probleme auf:
+
+- Das `src`-Verzeichnis musste durch eine `__init__.py`-Datei als Python-Package eingerichtet werden.
+- Importprobleme zwischen Quellcode und Tests mussten behoben werden.
+- Fehler durch falsche Einrückungen (Indentation) in Testdateien wurden korrigiert.
+- Die Tests mussten aus dem Projektverzeichnis (`root`) ausgeführt werden, damit alle Module gefunden wurden.
+- Das Mocking-Beispiel wurde erweitert, sodass neben dem Rückgabewert auch das Verhalten der Methode überprüft wird.
+
+## Fazit
+
+Die KI wurde als Unterstützung für Struktur, Ideen und Codebeispiele genutzt. Die Integration in das Projekt, die Fehlerbehebung sowie die Anpassung an die Aufgabenstellung erfolgten eigenständig. Insbesondere die Projektstruktur, die Testausführung, das Mocking und die Git-History wurden manuell überprüft und entsprechend angepasst.
+
+# Git History
 
 Die Entwicklung wurde vollständig mit Git dokumentiert.
 
